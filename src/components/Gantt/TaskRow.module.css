@@ -1,0 +1,73 @@
+.row {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+  height: 40px;
+}
+
+.taskName {
+  width: 220px;
+  padding: 8px 10px;
+  font-size: 13px;
+  color: #374151;
+  background: #fafafa;
+  border-right: 1px solid #e5e7eb;
+}
+
+.timeline {
+  position: relative;
+  flex: 1;
+}
+
+.bar {
+  position: absolute;
+  top: 8px;
+  height: 24px;
+  background: #8fb2e1;
+  border-radius: 4px;
+  transition: background 0.2s, box-shadow 0.2s;
+  user-select: none;
+}
+
+.resizeHandle {
+  position: absolute;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  cursor: ew-resize;
+}
+
+.resizeHandle.left {
+  left: 0;
+}
+
+.resizeHandle.right {
+  right: 0;
+}
+
+.tooltip {
+  position: absolute;
+  top: -28px;
+  background: #111827;
+  color: white;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.start {
+  left: 0;
+  transform: translateX(-50%);
+}
+
+.end {
+  right: 0;
+  transform: translateX(50%);
+}
+
+.center {
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1f2937;
+}
